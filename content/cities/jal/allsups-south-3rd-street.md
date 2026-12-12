@@ -1,5 +1,5 @@
 ---
 title: "Allsup's"
-url: /roswell/allsups-west-2nd-street/
+url: /jal/allsups-south-3rd-street/
 shop: convenience
 ---
